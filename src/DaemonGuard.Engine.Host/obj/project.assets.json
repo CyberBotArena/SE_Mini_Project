@@ -445,11 +445,19 @@
   "project": {
     "version": "1.0.0",
     "restore": {
+<<<<<<< HEAD
       "projectUniqueName": "C:\\Users\\USER\\Desktop\\SE_Mini_Project\\src\\DaemonGuard.Engine.Host\\DaemonGuard.Engine.Host.csproj",
       "projectName": "DaemonGuard.Engine.Host",
       "projectPath": "C:\\Users\\USER\\Desktop\\SE_Mini_Project\\src\\DaemonGuard.Engine.Host\\DaemonGuard.Engine.Host.csproj",
       "packagesPath": "C:\\Users\\USER\\.nuget\\packages\\",
       "outputPath": "C:\\Users\\USER\\Desktop\\SE_Mini_Project\\src\\DaemonGuard.Engine.Host\\obj\\",
+=======
+      "projectUniqueName": "c:\\Users\\USER\\Desktop\\SE_Mini_Project-main (1)\\repo-fresh\\src\\DaemonGuard.Engine.Host\\DaemonGuard.Engine.Host.csproj",
+      "projectName": "DaemonGuard.Engine.Host",
+      "projectPath": "c:\\Users\\USER\\Desktop\\SE_Mini_Project-main (1)\\repo-fresh\\src\\DaemonGuard.Engine.Host\\DaemonGuard.Engine.Host.csproj",
+      "packagesPath": "C:\\Users\\USER\\.nuget\\packages\\",
+      "outputPath": "c:\\Users\\USER\\Desktop\\SE_Mini_Project-main (1)\\repo-fresh\\src\\DaemonGuard.Engine.Host\\obj\\",
+>>>>>>> 4036e9b5120db68c4c42e2293316cccd0f8c3f91
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\USER\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -465,6 +473,7 @@
           "framework": "net10.0-windows7.0",
           "targetAlias": "net10.0-windows",
           "projectReferences": {
+<<<<<<< HEAD
             "C:\\Users\\USER\\Desktop\\SE_Mini_Project\\src\\DaemonGuard.Collector\\DaemonGuard.Collector\\DaemonGuard.Collector.csproj": {
               "projectPath": "C:\\Users\\USER\\Desktop\\SE_Mini_Project\\src\\DaemonGuard.Collector\\DaemonGuard.Collector\\DaemonGuard.Collector.csproj"
             },
@@ -473,6 +482,16 @@
             },
             "C:\\Users\\USER\\Desktop\\SE_Mini_Project\\src\\DaemonGuard.Engine\\DaemonGuard.Engine.csproj": {
               "projectPath": "C:\\Users\\USER\\Desktop\\SE_Mini_Project\\src\\DaemonGuard.Engine\\DaemonGuard.Engine.csproj"
+=======
+            "c:\\Users\\USER\\Desktop\\SE_Mini_Project-main (1)\\repo-fresh\\src\\DaemonGuard.Collector\\DaemonGuard.Collector\\DaemonGuard.Collector.csproj": {
+              "projectPath": "c:\\Users\\USER\\Desktop\\SE_Mini_Project-main (1)\\repo-fresh\\src\\DaemonGuard.Collector\\DaemonGuard.Collector\\DaemonGuard.Collector.csproj"
+            },
+            "c:\\Users\\USER\\Desktop\\SE_Mini_Project-main (1)\\repo-fresh\\src\\DaemonGuard.Database\\DaemonGuard.Database.csproj": {
+              "projectPath": "c:\\Users\\USER\\Desktop\\SE_Mini_Project-main (1)\\repo-fresh\\src\\DaemonGuard.Database\\DaemonGuard.Database.csproj"
+            },
+            "c:\\Users\\USER\\Desktop\\SE_Mini_Project-main (1)\\repo-fresh\\src\\DaemonGuard.Engine\\DaemonGuard.Engine.csproj": {
+              "projectPath": "c:\\Users\\USER\\Desktop\\SE_Mini_Project-main (1)\\repo-fresh\\src\\DaemonGuard.Engine\\DaemonGuard.Engine.csproj"
+>>>>>>> 4036e9b5120db68c4c42e2293316cccd0f8c3f91
             }
           }
         }
@@ -509,7 +528,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.402/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.403/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.CSharp": "(,4.7.32767]",
           "Microsoft.VisualBasic": "(,10.4.32767]",
