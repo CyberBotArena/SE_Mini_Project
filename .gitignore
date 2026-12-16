@@ -19,3 +19,6 @@
 *.snupkg
 *.pdb
 TestResults/
+
+# Local collector demo
+/src/DaemonGuard.Collector/DaemonGuard.Collector.Demo/
