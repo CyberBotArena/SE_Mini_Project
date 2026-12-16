@@ -1,4 +1,0 @@
-<Project Sdk="Microsoft.NET.Sdk">
-  <PropertyGroup><OutputType>Exe</OutputType><TargetFramework>net8.0-windows</TargetFramework><Nullable>enable</Nullable><ImplicitUsings>enable</ImplicitUsings><EnableWindowsTargeting>true</EnableWindowsTargeting></PropertyGroup>
-  <ItemGroup><ProjectReference Include="../DaemonGuard.Collector/DaemonGuard.Collector.csproj" /></ItemGroup>
-</Project>
